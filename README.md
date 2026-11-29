@@ -4,7 +4,7 @@ A full-stack web application that helps users record income and expenses, review
 
 ## Live Demo
 
-The application is deployed on Render. Add the public Render URL here once copied from the Render service dashboard.
+The application is deployed on Render.\n\n**Live application:** https://spendwise-expense-tracker-pvqa.onrender.com/login
 
 ## Features
 
